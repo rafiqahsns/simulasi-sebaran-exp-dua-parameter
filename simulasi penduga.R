@@ -1,6 +1,6 @@
 library(ggplot2)
 
-#### BAGIAN 1 ###################################################################
+#### BAGIAN I ###################################################################
 
 # Fungsi random exp dua parameter
 r_exp <- function(n,mu,beta) { 
@@ -39,7 +39,7 @@ penduga_mle <- function(ulangan, n, mu, beta, outlier=F) {
   return(list(mean=mean(mu_duga), var=var(mu_duga)))
 }
 
-# NOMOR 3 dan 4 ----------------------------------------------------------------------
+# NOMOR 1 dan 2 ----------------------------------------------------------------------
 
 # Misalnya mu = 6 beta = 2
 mu = 6
@@ -55,7 +55,7 @@ cat("Mean penduga momen: ", as.character(pm$mean), "\n",
     "Ragam penduga momen: ", as.character(pm$var), "\n",
     "Ragam penduga kemungkinan maks: ", as.character(pl$var), sep="")
 
-# NOMOR 5 ----------------------------------------------------------------------------
+# NOMOR 3 ----------------------------------------------------------------------------
 
 perbandingan_n <- data.frame()
 
@@ -99,7 +99,7 @@ ggplot(data=perbandingan_n, aes(x=n, y=var, group=type, color=type)) +
         legend.text = element_text(size = 18)
         ) 
 
-# NOMOR 6 ----------------------------------------------------------------------------
+# NOMOR 4 ----------------------------------------------------------------------------
 
 perbandingan_n_out <- data.frame()
 
@@ -142,7 +142,7 @@ ggplot(data=perbandingan_n_out, aes(x=n, y=var, group=type, color=type)) +
         legend.text = element_text(size = 18)
   ) 
 
-#### BAGIAN 2 ###################################################################
+#### BAGIAN II ###################################################################
 
 # Fungsi Penduga Momen 2 Parameter
 penduga_momen_2 <- function(ulangan, n, mu, beta) {
