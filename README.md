@@ -1,1 +1,1 @@
-# simulasi-sebaran-exp-dua-parameter
+# Simulasi Sebaran Eksponensial Dua Parameter
