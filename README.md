@@ -1,0 +1,1 @@
+# simulasi-sebaran-exp-dua-parameter
